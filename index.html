@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Body Mass Index Calculator</h1>
+        <p class="description">
+          Enter your weight and height to calculate your BMI and see your health category.
+        </p>
+        <form id="bmi-form" novalidate>
+          <div class="field">
+            <label for="weight">Weight (kg)</label>
+            <input
+              type="number"
+              id="weight"
+              name="weight"
+              min="0"
+              step="0.1"
+              placeholder="e.g. 68"
+              required
+            />
+            <p class="helper" id="weight-helper"></p>
+          </div>
+          <div class="field">
+            <label for="height">Height (cm)</label>
+            <input
+              type="number"
+              id="height"
+              name="height"
+              min="0"
+              step="0.1"
+              placeholder="e.g. 172"
+              required
+            />
+            <p class="helper" id="height-helper"></p>
+          </div>
+          <button type="submit">Calculate BMI</button>
+        </form>
+        <output id="result" aria-live="polite">
+          <p class="result-placeholder">Your BMI result will appear here.</p>
+        </output>
+      </section>
+      <section class="card info">
+        <h2>What your BMI means</h2>
+        <ul>
+          <li><span>Underweight:</span> BMI less than 18.5</li>
+          <li><span>Normal weight:</span> BMI between 18.5 and 24.9</li>
+          <li><span>Overweight:</span> BMI between 25 and 29.9</li>
+          <li><span>Obesity:</span> BMI 30 or greater</li>
+        </ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
